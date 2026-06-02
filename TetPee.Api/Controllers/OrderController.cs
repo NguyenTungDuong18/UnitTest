@@ -37,7 +37,7 @@ public class OrderController : ControllerBase
     public async Task<IActionResult> CancelOrder([FromQuery] Guid productId)
     {
 
-        await _orderService.CancelOrder(productId);
+        // await _orderService.CancelOrder(productId);
         return Ok(ApiResponseFactory.SuccessResponse("", "Order cancelled", HttpContext.TraceIdentifier));
     }
 }
